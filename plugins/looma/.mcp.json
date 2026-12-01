@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "looma": {
+      "type": "http",
+      "url": "https://zmebpwuqzxilbitwjdfn.supabase.co/functions/v1/mcp-server"
+    }
+  }
+}

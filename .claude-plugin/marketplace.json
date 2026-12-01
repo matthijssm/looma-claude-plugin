@@ -1,0 +1,19 @@
+{
+  "name": "looma",
+  "owner": {
+    "name": "Looma",
+    "url": "https://heylooma.com"
+  },
+  "metadata": {
+    "description": "Claude plugins for Looma, the inventory, sales and profit tracker for secondhand resellers."
+  },
+  "plugins": [
+    {
+      "name": "looma",
+      "source": "./plugins/looma",
+      "description": "See your stock, sales and profit, get advice, prepare listings and put them on Vinted as drafts.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

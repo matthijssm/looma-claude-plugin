@@ -1,0 +1,12 @@
+{
+  "name": "looma",
+  "version": "1.0.0",
+  "description": "Looma for Claude: see your reseller stock, sales and profit, get analyses and advice, prepare listings, and put them on Vinted as drafts that you publish yourself.",
+  "author": {
+    "name": "Looma",
+    "url": "https://heylooma.com"
+  },
+  "homepage": "https://heylooma.com",
+  "license": "UNLICENSED",
+  "keywords": ["looma", "vinted", "reselling", "inventory", "secondhand", "listings"]
+}
